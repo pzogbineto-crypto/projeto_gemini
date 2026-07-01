@@ -1,0 +1,6 @@
+venv/
+*.json
+meu_projeto_dbt/target/
+meu_projeto_dbt/dbt_packages/
+__pycache__/
+.prefect/

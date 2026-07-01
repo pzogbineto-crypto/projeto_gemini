@@ -1,0 +1,77 @@
+[0m10:16:11.708775 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C0EF3F56A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C0ECC60B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C0F1CA7890>]}
+
+
+============================== 10:16:11.720399 | ca85a861-4f3e-4d03-9752-8b340778f889 ==============================
+[0m10:16:11.720399 [info ] [MainThread]: Running with dbt=1.12.0-b3
+[0m10:16:11.721638 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\pzogb\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init meu_projeto_dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m10:16:11.769521 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\pzogb\.dbt
+[0m10:16:11.775261 [debug] [MainThread]: Starter project path: C:\Users\pzogb\OneDrive\Documentos\projeto_gemini\venv\Lib\site-packages\dbt\include\starter_project
+[0m10:16:11.794069 [info ] [MainThread]: Setting up your profile.
+[0m10:18:06.621332 [info ] [MainThread]: Profile meu_projeto_dbt written to C:\Users\pzogb\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m10:18:06.625932 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m10:18:06.627016 [info ] [MainThread]: dbt version: 1.12.0-b3
+[0m10:18:06.627646 [info ] [MainThread]: python version: 3.14.2
+[0m10:18:06.628112 [info ] [MainThread]: python path: C:\Users\pzogb\OneDrive\Documentos\projeto_gemini\venv\Scripts\python.exe
+[0m10:18:06.628831 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m10:18:06.678191 [info ] [MainThread]: Using profiles dir at C:\Users\pzogb\.dbt
+[0m10:18:06.686428 [info ] [MainThread]: Using profiles.yml file at C:\Users\pzogb\.dbt\profiles.yml
+[0m10:18:06.687885 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\pzogb\OneDrive\Documentos\projeto_gemini\meu_projeto_dbt\dbt_project.yml
+[0m10:18:06.691920 [info ] [MainThread]: adapter type: postgres
+[0m10:18:06.695993 [info ] [MainThread]: adapter version: 1.10.2
+[0m10:18:06.913749 [info ] [MainThread]: Configuration:
+[0m10:18:06.916892 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m10:18:06.917647 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m10:18:06.918311 [info ] [MainThread]: Required dependencies:
+[0m10:18:06.918879 [debug] [MainThread]: Executing "git --help"
+[0m10:18:06.925339 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m10:18:06.926173 [info ] [MainThread]: Connection:
+[0m10:18:06.926744 [info ] [MainThread]:   host: 34.66.226.22
+[0m10:18:06.927232 [info ] [MainThread]:   port: 5432
+[0m10:18:06.927728 [info ] [MainThread]:   user: postgres
+[0m10:18:06.928211 [info ] [MainThread]:   database: postgres
+[0m10:18:06.928742 [info ] [MainThread]:   schema: analytics
+[0m10:18:06.929241 [info ] [MainThread]:   connect_timeout: 10
+[0m10:18:06.929735 [info ] [MainThread]:   role: None
+[0m10:18:06.930215 [info ] [MainThread]:   search_path: None
+[0m10:18:06.930734 [info ] [MainThread]:   keepalives_idle: 0
+[0m10:18:06.931229 [info ] [MainThread]:   sslmode: None
+[0m10:18:06.931738 [info ] [MainThread]:   sslcert: None
+[0m10:18:06.935239 [info ] [MainThread]:   sslkey: None
+[0m10:18:06.935826 [info ] [MainThread]:   sslrootcert: None
+[0m10:18:06.936235 [info ] [MainThread]:   application_name: dbt
+[0m10:18:06.936683 [info ] [MainThread]:   retries: 1
+[0m10:18:06.937448 [info ] [MainThread]: Registered adapter: postgres=1.10.2
+[0m10:18:07.255687 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m10:18:07.381503 [debug] [MainThread]: Using postgres connection "debug"
+[0m10:18:07.382020 [debug] [MainThread]: On debug: select 1 as id
+[0m10:18:07.382512 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:18:08.721660 [debug] [MainThread]: SQL status: SELECT 1 in 1.339 seconds
+[0m10:18:08.722642 [debug] [MainThread]: On debug: Close
+[0m10:18:08.724512 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m10:18:08.725406 [info ] [MainThread]: [31m1 check failed:[0m
+[0m10:18:08.726137 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m10:18:08.735967 [info ] [MainThread]: Your new dbt project "meu_projeto_dbt" was created!
+Initialized new project in C:\Users\pzogb\OneDrive\Documentos\projeto_gemini\meu_projeto_dbt\meu_projeto_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m10:18:08.738022 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m10:18:08.739209 [debug] [MainThread]: Command `dbt init` succeeded at 10:18:08.739049 after 117.39 seconds
+[0m10:18:08.739544 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m10:18:08.739869 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C0F1B27100>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C0F22BBAD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C0ECBC8C00>]}
+[0m10:18:08.740261 [debug] [MainThread]: Flushing usage events
+[0m10:18:09.687436 [debug] [MainThread]: An error was encountered while trying to flush usage events
