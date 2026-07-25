@@ -6,6 +6,16 @@ O objetivo principal foi construir um ecossistema de dados resiliente, escaláve
 
 ---
 
+**Problema que este projeto resolve**
+
+Sistemas de dados precisam lidar com fontes externas, persistência incremental, modelagem analítica e automação de execução. Este projecto demonstra como estruturar esse fluxo de forma modular, com separação clara entre:
+
+* extração de dados via API;
+* armazenamento bruto em ficheiros JSON;
+* carga para PostgreSQL no GCP;
+* transformação com dbt;
+* orquestração do pipeline com Prefect.
+
 ## 🏗️ Arquitetura do Projeto
 
 O fluxo de dados segue o conceito de **Modern Data Stack** e foi estruturado da seguinte forma:
@@ -50,21 +60,20 @@ O fluxo de dados segue o conceito de **Modern Data Stack** e foi estruturado da 
 ## 🏃‍♂️ Como Executar este Projeto Localmente
 
 ### Pré-requisitos
-* Python instalado
-* Uma instância ativa de PostgreSQL (Local ou na Nuvem)
+* Python instalado;
+* PostgreSQL activo localmente ou no GCP;
+* credenciais e acesso configurados para a base de dados;
+* ambiente dbt preparado com o profiles.yml.
 
 ### Passo a Passo
-
-1. Clone o repositório:
 ```bash
-git clone [https://github.com/seu-usuario/nome-do-repositorio.git](https://github.com/seu-usuario/nome-do-repositorio.git)
-cd nome-do-repositorio
+1. Clone o repositório:
+git clone https://github.com/pedro-zogbi/projeto_gemini.git
+cd cd projeto_gemini
 
 2. Crie e ative o ambiente virtual:
 
-python -m venv venv
-# No Windows:
-.\venv\Scripts\activate
+python -m venv venv # Windows venv\Scripts\activate # macOS / Linux source venv/bin/activate
 
 3. Instale as dependências:
 
